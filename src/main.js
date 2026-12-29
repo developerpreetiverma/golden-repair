@@ -76,7 +76,7 @@ function frame(now) {
   if (endedAt === null && threads.ropes.every((q) => q.gold >= 1)) { endedAt = life; $('line').textContent = ''; document.body.classList.add('done') }
   const age = endedAt === null ? -1 : life - endedAt, bloom = smooth(0, 2.6, age)
   finale.value = bloom * (0.55 + 0.45 * Math.exp(-Math.max(0, age - 1.4) * 0.6)); glow.intensity = bloom * 2.2 + kick * 1.2; dust.material.uniforms.age.value = age
-  rose.open(bloom); rose.group.rotation.set(-0.16 + Math.sin(life * 0.5) * 0.02, Math.sin(life * 0.37) * 0.07, bloom * 0.12 + Math.sin(life * 9) * kick * 0.012); rose.group.position.y = HOME - kick * 0.035 - bloom * 0.1
+  rose.open(bloom); rose.group.rotation.set(-0.16 + Math.sin(life * 0.5) * 0.02, Math.sin(life * 0.37) * 0.07, bloom * 0.12 + Math.sin(life * 9) * kick * 0.012); rose.group.position.y = HOME - kick * 0.035 - bloom * 0.3
   scene.environmentIntensity = 0.28 + bloom * 0.1
   threads.update(dt)
   camera.position.set(Math.sin(life * 0.2) * 0.12, 0.05, 7.5 - bloom * 0.35); camera.lookAt(0, -0.05 + bloom * 0.05, 0)
