@@ -1,0 +1,18 @@
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #12302f; overflow: hidden; color: #fdf3e6; }
+canvas { display: block; width: 100vw; height: 100dvh; cursor: grab; touch-action: none; }
+#line, #hint, #end { position: fixed; left: 0; right: 0; text-align: center; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; pointer-events: none; padding: 0 16px; }
+#line { top: 4.6vh; font-size: clamp(26px, 6.6vmin, 62px); }
+#hint { top: 5vh; font-style: italic; font-size: clamp(24px, 5.4vmin, 52px); opacity: .8; transition: opacity .8s; }
+#end { top: 3vh; font-style: italic; font-size: clamp(24px, 5.4vmin, 52px); line-height: 1.12; text-shadow: 0 0 22px #0a1c1b, 0 0 8px #0a1c1b; }
+#end span { display: block; opacity: 0; transition: opacity 1.4s; }
+#end span + span { color: #ffd27a; transition-delay: 1.3s; }
+.done #end span { opacity: 1; }
+.busy #hint, .done #hint { opacity: 0; }
+#bar { position: fixed; right: 16px; bottom: max(14px, env(safe-area-inset-bottom)); display: grid; gap: 8px; }
+button { padding: 9px 15px; border: 1px solid #ffffff2b; border-radius: 99px; background: #0b2221b0; color: #fdf3e6; font: 500 13px system-ui, sans-serif; cursor: pointer; }
+button:hover { background: #1f4a47; }
+button:focus-visible { outline: 2px solid #ffd27a; outline-offset: 2px; }
+#fallback { position: fixed; inset: 0; margin: auto; height: fit-content; padding: 24px; text-align: center; font: 16px system-ui, sans-serif; }
