@@ -2,6 +2,8 @@
 
 A broken porcelain rose with twelve threads of words hanging from it. Pull a thread and one part of the rose is mended with gold, like the Japanese craft of kintsugi.
 
+Try it live: https://developerpreetiverma.github.io/golden-repair/
+
 Made by [@commerce2coding](https://www.instagram.com/commerce2coding/) with Three.js and Vite.
 
 ## Run it
